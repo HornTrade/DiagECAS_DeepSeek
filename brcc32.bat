@@ -1,0 +1,1 @@
+brcc32.exe D:\Work\ECAS\DiagECAS\Diag_ini.rc
